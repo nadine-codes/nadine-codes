@@ -47,6 +47,7 @@
 
 ### Showcased Projects
 
+- [Magical Library](https://magicallibrary.vercel.app) 📚 - Magical live dashboard for your coding agents, usage, and skills.
 - [HealthSurface.com](https://www.healthsurface.com) 🏆 - Health news, funding and jobs, labeled by source type and summarized by AI.
 -  [Coverage Agent](https://coverage-agent-rosy.vercel.app) 🥇 - AI agent that verifies a patient's dental insurance before surgery, so coordinators skip hours on hold.
 - [Virtual Market](https://virtual-farmers-market.vercel.app) 🥈 - 3D pixel-art farmers market of real San Francisco small businesses, with AI vendors and a Gift Finder.
@@ -58,13 +59,13 @@
 
 ### :woman_technologist: About Me :
 
-:wave: I am a Product Designer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from the USA.
+:wave: I am a Product Designer & Design Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from the USA.
 
 - :telescope: I’m working as a Product Designer and contributing to building web & mobile applications.
 
 - :seedling: Exploring Mobile App Developmet & Data Visualization.
 
-- :zap: In my free time, I trade currencies indices 📈 and do yoga🧘‍♀️.
+- :zap: In my free time, I trade commodities 📈 and do yoga🧘‍♀️.
 
   
 <div align="center">
