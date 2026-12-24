@@ -59,9 +59,9 @@
 
 ### :woman_technologist: About Me :
 
-:wave: I am a Product Designer & Design Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from the USA.
+:wave: I am a Product Designer & AI Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from the USA.
 
-- :telescope: I’m working as a Product Designer and contributing to building web & mobile applications.
+- :telescope: I’m working as a Product Designer & AI Builder and contributing to building web & mobile applications.
 
 - :seedling: Exploring Mobile App Developmet & Data Visualization.
 
