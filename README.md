@@ -47,7 +47,7 @@
 
 ### Showcased Projects
 
-- [Magical Library](https://magicallibrary.vercel.app) 📚 - Magical live dashboard for your coding agents, usage, and skills.
+- [Magical Library](https://magicallibrary.vercel.app) 🥈 - Magical live dashboard for your coding agents, usage, and skills.
 - [HealthSurface.com](https://www.healthsurface.com) 🏆 - Health news, funding and jobs, labeled by source type and summarized by AI.
 -  [Coverage Agent](https://coverage-agent-rosy.vercel.app) 🥇 - AI agent that verifies a patient's dental insurance before surgery, so coordinators skip hours on hold.
 - [Virtual Market](https://virtual-farmers-market.vercel.app) 🥈 - 3D pixel-art farmers market of real San Francisco small businesses, with AI vendors and a Gift Finder.
